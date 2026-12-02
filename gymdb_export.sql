@@ -1,6 +1,3 @@
--- Edzoterem - teljes adatbazis export (gymdb)
--- Tartalmazza a CREATE DATABASE utasitast, a members, lessons es memberlesson tablat.
-
 CREATE DATABASE IF NOT EXISTS `gymdb` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
 USE `gymdb`;
 
